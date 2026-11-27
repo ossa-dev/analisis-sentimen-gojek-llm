@@ -1,0 +1,64 @@
+{
+  "eksperimen": "Pelabelan seluruh data dengan Qwen 3.8 27B (Tahap B)",
+  "prompt_versi": "v2",
+  "prompt_hash": "79d567959c6f72cccb9b0129de0aafb0c1347e46c9170daf6b7f7e55a62c056e",
+  "model_provider": "groq",
+  "model_id": "qwen/qwen3.8-27b",
+  "maks_token": 3000,
+  "extra": {
+    "reasoning_effort": "none",
+    "reasoning_format": "hidden",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "hasil_label_sentimen",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "hasil": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "integer"
+                  },
+                  "label": {
+                    "type": "string",
+                    "enum": [
+                      "negatif",
+                      "netral",
+                      "positif"
+                    ]
+                  }
+                },
+                "required": [
+                  "id",
+                  "label"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "hasil"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "format_utama": "strict_json_schema",
+  "fallback": "json_object, lalu prompt saja (hanya bila HTTP 400 karena JSON)",
+  "batch": 10,
+  "temperature": 0,
+  "maks_karakter": 1000,
+  "seed_urutan": 20261109,
+  "labeli_pilot_validasi": false,
+  "n_target": 16459,
+  "n_batch": 1646,
+  "hash_daftar_id": "e157c1dbdaeb30d4c00db8396d23c5150a147761f0992c9f871ac7a3dce9b31e",
+  "catatan": "Pilot dan validasi dikeluarkan. Hanya teks ulasan yang dikirim. API key tidak disimpan.",
+  "dibuat": "2026-11-04T19:49:39"
+}

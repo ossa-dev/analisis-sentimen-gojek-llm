@@ -1,0 +1,7 @@
+﻿model,run,n_data,n_terisi,n_valid,n_tidak_valid,n_belum_diproses,kesesuaian_%,kappa,ci_bawah,ci_atas,kategori
+gpt-oss-20b,1,30,30,30,0,0,96.7,0.948,0.829,1.0,almost perfect
+gpt-oss-20b,2,30,30,30,0,0,93.3,0.894,0.734,1.0,almost perfect
+nemotron-3.5-lightning,1,30,30,30,0,0,83.3,0.73,0.493,0.938,substantial
+nemotron-3.5-lightning,2,30,30,30,0,0,80.0,0.683,0.451,0.893,substantial
+gemini-3.8-flash,1,30,30,30,0,0,96.7,0.947,0.82,1.0,almost perfect
+gemini-3.8-flash,2,30,30,30,0,0,96.7,0.947,0.818,1.0,almost perfect

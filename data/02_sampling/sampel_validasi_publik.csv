@@ -1,0 +1,201 @@
+﻿id_sampel,id_ulasan,kota,wilayah,rating,kelas_llm_awal,teks_ulasan
+V001,GJK-001972,banjarmasin,Kalimantan,4,netral,Dimana kantor gojekny sekarang ya?
+V002,GJK-014251,surabaya,Jawa,5,positif,Go-jek adalah yang terbaik
+V003,GJK-008792,jakarta_kemang,Jawa,5,positif,Pelayanannya rapih
+V004,GJK-001581,bandung,Jawa,4,netral,Kantor Driver Gojek
+V005,GJK-000024,bandung,Jawa,1,negatif,Sy tidak suka sm ojeg klo jemput sekolah tidak mau turun sdh sering pake aplikasi ojeg pantesan lamaaaa banget dia nunggu dimotor supaya apa anak nya yg nyamperin ya ga bisa gitu kan susah nyari ke tmpt parkir nya next turun cari satpam buat halo2
+V006,GJK-005114,depok,Jawa,5,netral,Jl. Juanda
+V007,GJK-008171,jakarta_kemang,Jawa,5,positif,"Tempatnya nyaman,pelayanan ok banget."
+V008,GJK-010323,jakarta_kemang,Jawa,5,positif,Rame
+V009,GJK-014768,tangerang,Jawa,4,positif,Keperluan cek suhu rutinitas pelayanan cepat memuaskan
+V010,GJK-010980,semarang,Jawa,5,netral,Cara dafdar y gimana boos
+V011,GJK-015700,yogyakarta,Jawa,3,negatif,jujur tolong dipersiapkan armada lebih karna pada saat hujan susah sekali mendapatkan armada gojek
+V012,GJK-016054,yogyakarta,Jawa,5,positif,Pelayanan CS sangat ramah dan cepat
+V013,GJK-015169,tangerang,Jawa,4,negatif,Pendaftaran nya Lama
+V014,GJK-005371,depok,Jawa,5,positif,Bagus
+V015,GJK-006720,jakarta_blokm,Jawa,5,positif,Nyaman
+V016,GJK-008332,jakarta_kemang,Jawa,5,positif,"Mantab, tapi bagusan kantor GRAB yaa"
+V017,GJK-013879,surabaya,Jawa,5,positif,Ayo nggojek sek
+V018,GJK-015858,yogyakarta,Jawa,5,netral,"Masih buka gak ya , buat daftar jadi ojol nya."
+V019,GJK-009077,jakarta_kemang,Jawa,5,positif,Asyik aja
+V020,GJK-003702,denpasar,Bali & Nusa Tenggara,1,negatif,"Selama saya pesen gojek baru kali ini saya di tipu tolong pihak gojek tindak lanjuti driver nakal atas nama Robertus kenidin no motor [DISAMARKAN] Saya punya bukti percakapan di aplikasi gojek,bukti transfer dan wa chat"
+V021,GJK-009094,jakarta_kemang,Jawa,5,netral,Tempat registrasi gojek di mari yah
+V022,GJK-016510,yogyakarta,Jawa,5,positif,Bagus
+V023,GJK-001812,bandung,Jawa,3,netral,Oke
+V024,GJK-001790,bandung,Jawa,5,netral,Oke
+V025,GJK-010510,jakarta_kemang,Jawa,5,negatif,Antri ya .....
+V026,GJK-015950,yogyakarta,Jawa,5,netral,Maaf mau tanya apa masih bisa daftar gobike ya?
+V027,GJK-005065,depok,Jawa,5,positif,Mantap dan cepat pelayanan nya
+V028,GJK-013340,surabaya,Jawa,5,negatif,Wes entok SMS kantor di tutup apes
+V029,GJK-015038,tangerang,Jawa,5,positif,Sangat membantu
+V030,GJK-006861,jakarta_blokm,Jawa,4,positif,"Saya datang hanya sebagai pengunjung. Kantor ini memiliki layanan yang baik untuk karyawannya. Ada pasar makanan di ruang bawah tanah, kafe, pusat permainan, stasiun olahraga, ruang rapat yang nyaman, dan lain-lain. …"
+V031,GJK-010818,semarang,Jawa,5,netral,Maaf mao tanya ke bagian pendaftaran gmn y
+V032,GJK-000944,bandung,Jawa,5,positif,Karya anak bangsa. Salam satu aspal
+V033,GJK-013368,surabaya,Jawa,5,negatif,He mau daptar gojek kok penuh
+V034,GJK-013542,surabaya,Jawa,5,netral,Kantor gojek apa sudah buka
+V035,GJK-006759,jakarta_blokm,Jawa,4,netral,Strategis
+V036,GJK-005864,jakarta_blokm,Jawa,1,negatif,"sistem sering Eror, saya beberapa kali pesan menggunakan aplikasi Gojek. driver tidak datang tapi saldo Go pay saya terpotong. Hati-hati modus penipuan baru. Saya sangat kecewa dengan kinerja Gojek, saya sudah lapor ke CS cman tidak bisa disolved issuenya"
+V037,GJK-009841,jakarta_kemang,Jawa,5,negatif,Selalu rame
+V038,GJK-003864,denpasar,Bali & Nusa Tenggara,5,positif,Kegiatan di kantor ini selalu sibuk dan ramai melayani mitra gojek.
+V039,GJK-006516,jakarta_blokm,Jawa,1,netral,Gimana cara daftar gojek
+V040,GJK-016467,yogyakarta,Jawa,5,positif,Ramah
+V041,GJK-010738,palembang,Sumatra,1,negatif,"Pelayanan satpam badan kecil sangat buruk, melayani sambil main hp. Gaya sengak nian, kapan hari be tekabar keno gojok driver"
+V042,GJK-005671,jakarta_blokm,Jawa,2,negatif,"Tolong gojek buka pemutihan untuk driver yg terputus mitra, agar mengurangi penganguran. Banyak sekali di lapangan yang mencari uang menjadi driver gojek tapi harus sewa. Buktikan jika gojek itu karya anak bangsa bukan anak bangsa yg harus di karyakan."
+V043,GJK-007973,jakarta_kemang,Jawa,4,negatif,Toiletnya ampun menyedihkan tolong di perhatikan untuk pihak gojek kasihan driver2
+V044,GJK-013112,surabaya,Jawa,1,negatif,Kecian para driper gojek nya pd ngeluh semua. tarif turun bbm naik
+V045,GJK-010006,jakarta_kemang,Jawa,5,positif,"Salam satu aspal,,,WANIIII"
+V046,GJK-011495,semarang,Jawa,5,netral,Ya gitu deh
+V047,GJK-003536,denpasar,Bali & Nusa Tenggara,1,negatif,"Kirain cuma saya aja yang kurang nyaman dengan pelayanan yang diberikan sama satpam disini ternyata setelah saya cek ulasan disini ternyata banyak juga yang mengeluh dengan pelayanan satpam yang tidak ramah, karena satpam disini rasa debt colector, ngomong ke driver sama customer ngegas banget, beda jauh sama satpam di bank bri baru masuk aja langsung dilayani dengan baik, kagak ada tuh ngomong pakai nada tinggi"
+V048,GJK-009687,jakarta_kemang,Jawa,5,netral,Karena saya mitra gojek
+V049,GJK-003373,denpasar,Bali & Nusa Tenggara,1,negatif,Kenapa gojek semua hari ini menolak orderan? Sudah satu jam saya menunggu driver di tolak lagi!
+V050,GJK-013796,surabaya,Jawa,4,netral,Bissmillah cari nafkah di sini
+V051,GJK-002441,bogor,Jawa,5,positif,Tempat bagus bersih parkiran nyaman luas
+V052,GJK-009384,jakarta_kemang,Jawa,5,positif,Bagus
+V053,GJK-013128,surabaya,Jawa,5,netral,"Min, mohon petunjuk & informasi call center gofood wil jatim. Terimakasih"
+V054,GJK-007624,jakarta_kemang,Jawa,3,negatif,Ijin untuk driver goride di kasih free masuknya .... Pertimbangan apa yang menyebabkan Gojek harus ngambil keuntungan parkir driver yaa
+V055,GJK-004830,depok,Jawa,4,negatif,"Mantaibs, sayang gak pke AC disini 😂😂 …"
+V056,GJK-015558,tangerang,Jawa,5,positif,Bagus
+V057,GJK-011875,solo,Jawa,1,negatif,Pelayanannya lelet baik staff & securitynya. Saya mutasi dari jakarta tapi saya bolak-balik ngurus mutasi tapi ga selesai2 urusannya
+V058,GJK-014747,tangerang,Jawa,5,positif,"Selalu ada Jalan buat kita semua, terima kasih PT Gi"
+V059,GJK-010070,jakarta_kemang,Jawa,5,positif,Kerja baruuu
+V060,GJK-014374,tangerang,Jawa,4,negatif,Mau nanya min saya sudah daftar gojek di aplikasi gojek driver udah sukses daftar tunggu kabar selanjutnya udah hampir setahun belom juga ada panggilan info nyah bisa gak langsung ke kantor ini saya kasih cepe bos buat aktif in gojek saya tolong supaya langsung bisa ambil orderan bisa kan bos?😭😭🙏🏻🙏🏻 …
+V061,GJK-011081,semarang,Jawa,4,positif,Tidak usah takut kalau mau gojek ke sliwangi saja
+V062,GJK-013279,surabaya,Jawa,5,positif,Oke banget bikin pengangguran bisa punya kerjaan
+V063,GJK-006871,jakarta_blokm,Jawa,2,negatif,"Sayangnya, pengalaman pertama saya benar-benar gagal total, pesanan salah, restoran salah sama sekali. Pengemudi sangat meminta maaf, yang saya hargai, dan saya mendapat pengembalian dana, tetapi mereka tidak menawarkan untuk setidaknya …"
+V064,GJK-012634,surabaya,Jawa,5,negatif,"Kapan ada pendaftaran driver untuk wilayah BANGKALAN madura.?? Disini sangat kekurangan driver gojek. Orderannya melimpah. Tolong diadakan pendaftaran gojek diver untuk KTP wilayah BANGKALAN madura yaa. Soalnya saya pernah daftar disurabaya, ditolak karena KTP bangkalan. Sedangkan dsni orderan gojek melimpah. Dan sangat2 kekurangan driver. Mohon perhatiannya yaa untuk aplikator."
+V065,GJK-016615,yogyakarta,Jawa,5,positif,#Selalu ada cara untuk menjadi #pelindung bagi kaum intelektual
+V066,GJK-002185,bogor,Jawa,1,negatif,"Saya mau ganti nmr telp utk aplikasi custamer blm sampai masuk ke kantor nya udah di bilang satpam nggak bisa , gmn sih"
+V067,GJK-005021,depok,Jawa,5,positif,ramah jg cepat pelayanannya
+V068,GJK-001969,banjarmasin,Kalimantan,5,positif,Bagus Tempatnya ..Strategis d jalan besar..
+V069,GJK-013083,surabaya,Jawa,2,netral,Jadi driver Go-Jek pakai motor laki seperti VIXION GP ALL NEW 2018 apa boleh ??
+V070,GJK-008616,jakarta_kemang,Jawa,5,positif,"Parkirannya luas,kantornya para driver gojek"
+V071,GJK-013734,surabaya,Jawa,3,positif,Pelayanan baik
+V072,GJK-012824,surabaya,Jawa,1,negatif,"untuk peleyanan kurang rmah , untuk mb, berkerudung ,"
+V073,GJK-016394,yogyakarta,Jawa,5,negatif,jarang dapet order...
+V074,GJK-003097,bogor,Jawa,5,netral,Dekat
+V075,GJK-005495,jakarta_blokm,Jawa,1,negatif,"jelek, gofood lama bgt drivernya ampe sejam gadapet dapet apa apaan"
+V076,GJK-013989,surabaya,Jawa,5,positif,Mantaps
+V077,GJK-015402,tangerang,Jawa,5,positif,Joss
+V078,GJK-012497,surabaya,Jawa,4,netral,"Mau tanya min, saya kan dapat panggilan menjadi mitra gojek reguler, sedangkan di persyaratannya itu (KTP Surabaya) , dan yg jadi pertanyaan saya itu KTP terdaftar saya itu KTP ber alamat Sidoarjo min.. apakah bisa itu min?"
+V079,GJK-013428,surabaya,Jawa,5,positif,"Lokasi strategis, pelayanan cepat"
+V080,GJK-002038,banjarmasin,Kalimantan,5,netral,Mitra usaha
+V081,GJK-006350,jakarta_blokm,Jawa,5,positif,"Kantor nya keren, lokasi lantai atas Pasaraya"
+V082,GJK-016676,yogyakarta,Jawa,5,netral,Hassack
+V083,GJK-014289,surabaya,Jawa,1,positif,Bagus
+V084,GJK-011664,semarang,Jawa,5,positif,menyediakan peluang kerja
+V085,GJK-013927,surabaya,Jawa,4,netral,Lumayan
+V086,GJK-012651,surabaya,Jawa,4,netral,"DaftaR partneR go food... Lokasi nya mudah dijangkau.. ParkiRan juga lumayan luas.. Kebetulan mungkin si embak yang ngeladenin kita lagi berantem ama pacarnya kali ya... Jadi doi ngomongnya irit banget dan ga mau senyum padahal udah diajakin becanda tapi doi lagi garing banget hehehehe... So far fasilitas aman.. Ada lemari pendingin buat kita free ambil minum... Oiya kalo di dalem lagi penuh antrian, kita disuruh nunggu di tempat menunggu yg ada di tenda outdoor yang memang sudah disediakan.. Tapi ya gitu, agak panas kalo pas cuaca Surabaya lagi hot..."
+V087,GJK-013123,surabaya,Jawa,1,negatif,Oi kembalikan uang saya . Uang d potong tp makanan ga d antar
+V088,GJK-008723,jakarta_kemang,Jawa,5,netral,Mau tanya lowongan untuk driver gojek ada ga ya?
+V089,GJK-000040,bandung,Jawa,1,negatif,"Sekedar masukan, untuk layanan food kenapa sistem d rubah ga bisa d geser udah d resto? Ini untuk sekarang bnyak ga enak nya, sya pribadi sering ngencel karena kelamaan d jalan, apalagi kondisi jlan macet, dan sering datang ke resto belum d proses sama sekali dengan alasan HP nya g bunyi, mhon maaf klo bisa kembalikan ke yg dulu, bisa d geser kalo agk jauh juga, biar kjadian2 kya gini ga terulang kembali ke driver"
+V090,GJK-004203,denpasar,Bali & Nusa Tenggara,5,netral,Kompak
+V091,GJK-003495,denpasar,Bali & Nusa Tenggara,1,negatif,Tolong di perbaiki sistem aplikasi biar tidak merugikan driver .ini sering saya terima masuk orderan dari penumpang tapi penumpang tidak merasa order sudah sampai lokasi tapi penumpang tidak merasa order dan ini terjadi bukan sekali
+V092,GJK-000828,bandung,Jawa,3,negatif,Tolong jng terlalu lambat ya jemputnys
+V093,GJK-009527,jakarta_kemang,Jawa,1,negatif,parkir tidak ada
+V094,GJK-002456,bogor,Jawa,5,positif,Tempatnya gampang dicari dijalan baru bogor
+V095,GJK-014140,surabaya,Jawa,1,negatif,PELAYANAN PELANGGAN TERBURUK YANG PERNAH ADA!!!!!!!
+V096,GJK-010571,magelang,Jawa,3,netral,Ini beneran??
+V097,GJK-014550,tangerang,Jawa,1,negatif,"Aceng wajib narik dah kaya karyawan orang narik sebulan langsung di Suspen,gw dari akun reguler nyesel jd Aceng gojek."
+V098,GJK-007238,jakarta_kemang,Jawa,3,negatif,"Padat Terus ! Mengambil Tiket Antriannya Lama, karna Mesinnya Lemot ! Maklum Perusahaan Orang Lokal !"
+V099,GJK-010749,semarang,Jawa,5,negatif,"min knapa ya aku daftar ngga bisa, terdapat tulisan nik anda sudah tergabung k mitra pengemudi padahal belum pernah mendapat notif intervew apa vermuk, apa gara sudah pernah mendaftar suruh nunggu tapi saya ganti nomer hp ya, penjelasanya min, dan apa bisa daftar di kantor pusatnya langsung"
+V100,GJK-003601,denpasar,Bali & Nusa Tenggara,5,negatif,"1).No lamaku sudah tdk actif,saya sudah kasih no baru yg actif di office kok masih blm tampil di aplikasi gojek driver nya. Soalnya banyak cs yg menanyakan no hp mu yg actif mana sich.? 2).no polisi kendaraan,seharusnya yg bener [DISAMARKAN] tapi yg tampil adalah [DISAMARKAN] soalnya ada cs ku bingung dia nanyak kok huruf akhir platnya beda.??? Bgi mana solusinya.???"
+V101,GJK-015727,yogyakarta,Jawa,1,negatif,"Pelayanan sangat tidak ramah!! Terutama Karyawan ibu2 pake kerudung bagian nyemprot/cek suhu driver! Udah ketus, tua lagi, aneh gojek kok bisa rekrut Karyawan bagian Pelayanan seperti ini, ga malu sama mitra yg selalu ramah dan sopan dengan customer! Padahal kalian dibayar itu dari jerih payah driver tobat bu! Mudah2an anda segera dipecat"
+V102,GJK-012134,solo,Jawa,5,positif,Tempat nyaman
+V103,GJK-011025,semarang,Jawa,5,negatif,"Kecewa, udah jauh² dari kendal gak bisa daftar harus online dulu"
+V104,GJK-002460,bogor,Jawa,5,positif,Pelayanan nya bagus
+V105,GJK-015410,tangerang,Jawa,4,netral,Lumayan
+V106,GJK-004945,depok,Jawa,5,netral,Cuma lewat aja
+V107,GJK-005860,jakarta_blokm,Jawa,1,negatif,"Belum siap dr sdm niatnya bagus...cs ditelpon 30x lebih sibuk terus. Barang saya salah kirim ke rmh orng. Putus asa saya.tlp call center gak diangkat,telpon drivernya gak diangkat. Hilang barang ratusan ribu. Mau tau kelnjutannya juga gk ada yg bisa ditanya telpon sibuk / gak diangkat."
+V108,GJK-000750,bandung,Jawa,5,negatif,Susah parkir setiap hari selalu rame
+V109,GJK-002720,bogor,Jawa,5,positif,Pelayanan cepat
+V110,GJK-013871,surabaya,Jawa,3,netral,naikan tarif
+V111,GJK-011541,semarang,Jawa,5,netral,Bismillah
+V112,GJK-010634,palembang,Sumatra,1,negatif,"Gocar sekarang banyak rasan banyak lah nolak nyo, dkush diadoin promo untuk pelanggan karno susah buat pelanggan dk dapet driver. Banyak lah alesan nyo sm dk dibales cht alhasil pelanggan nunggu katek kejelasan"
+V113,GJK-005030,depok,Jawa,5,positif,Lokasi mudah di cari.dan aman
+V114,GJK-010718,palembang,Sumatra,5,netral,Oce
+V115,GJK-009908,jakarta_kemang,Jawa,5,negatif,Nunggu buka
+V116,GJK-013683,surabaya,Jawa,3,negatif,Lambat pelayanan nya
+V117,GJK-001520,bandung,Jawa,3,negatif,Sumpek deh
+V118,GJK-015732,yogyakarta,Jawa,5,negatif,"mau sedikit komplain ke gojek yogyakarta. anak saya kemarin dri smpn 10 Yogyakarta ke masjid shultonain nitikan kok kena tarif Rp 11,000 . padahal dari smp 10 ke masjid shultonain Nitikan berjarak 1.176 M .. Gimana penjelasannya njeh Biaya Jasa Zona I (Sumatera, Jawa-selain Jabodetabek, Bali) Biaya jasa batas bawah = Rp 1.850/km Biaya jasa batas atas = Rp 2.300/km Rentang biaya jasa minimal = Rp 9.250 s.d Rp 11.500 Biaya Jasa Zona II (Jabodetabek) Biaya jasa batas bawah = Rp 2.600/km Biaya jasa batas atas = Rp 2.700/km Rentang biaya jasa minimal = Rp 13.000 s.d Rp 13.500 Biaya Jasa Zona III (Kalimantan, Sulawesi, Nusa Tenggara dan sekitarnya, Maluku, Papua) Biaya jasa batas bawah = Rp 2.100/km Biaya jasa batas atas = Rp 2.600/km Rentang biaya jasa minimal = Rp 10.500 s.d Rp 13.000"
+V119,GJK-007678,jakarta_kemang,Jawa,5,netral,"Kantor OPS Gojek, guna pengurusan problem mengenai aplikasi, sekitaran permasalahan gojek dan mengenai rekan kerja dengan gojek, seperri pasar polis, Alian, Bank BNI, Bank BCA gojek, bahkan untuk pendaftaran aplikasi gojek, Gocar, Gosand."
+V120,GJK-015454,tangerang,Jawa,5,positif,bagus
+V121,GJK-005814,jakarta_blokm,Jawa,3,negatif,Selamat malam pt gojek indonesia...tolong di cek pembayaran gopay di MC DONALD ...banyak driver greb dan gojek pembayar memakai gopay..gara gara driver memakai gopay sy older mcd 4 ratus di pecah jadi.4 jadi pesanaya ada yg kurang...
+V122,GJK-008756,jakarta_kemang,Jawa,1,negatif,Antri nya ampun
+V123,GJK-003132,bogor,Jawa,4,positif,Mantap
+V124,GJK-000929,bandung,Jawa,1,negatif,Pengalaman terburuk adalah dateng ke tempat ini.
+V125,GJK-009766,jakarta_kemang,Jawa,5,negatif,"matap neh yg antri,,,"
+V126,GJK-007076,jakarta_blokm,Jawa,5,netral,Tanpa mempertanyakan
+V127,GJK-006648,jakarta_blokm,Jawa,5,netral,mau gabung
+V128,GJK-015532,tangerang,Jawa,5,netral,Ada banyak sekali.
+V129,GJK-002332,bogor,Jawa,4,positif,"Mantap tempat parkir luas, petugasnya ramah2"
+V130,GJK-007805,jakarta_kemang,Jawa,5,positif,GoJek wokeh makin maju Karya Anak Bangsa Sukses terus GoJek n' semua Mitra-nya Aamiin ya Robbal'alamiin...
+V131,GJK-005918,jakarta_blokm,Jawa,5,netral,Dana saya masuk ke tabungan jago gimana masuk lgi dana saya ke saldo gopay
+V132,GJK-007864,jakarta_kemang,Jawa,1,negatif,"G bener ini,yg di denger cuma customer aja,giliran driver yg laporan g di percaya,malah akun di suspend permanen..."
+V133,GJK-004264,denpasar,Bali & Nusa Tenggara,1,negatif,Pelayanan buruk
+V134,GJK-008920,jakarta_kemang,Jawa,4,positif,Bagus sekali tempat nya
+V135,GJK-011655,semarang,Jawa,5,negatif,Panas dan berkeringat...
+V136,GJK-005493,jakarta_blokm,Jawa,1,negatif,Payah. Jualan jasa tapi CS nya gabisa dihubungi. Di dm lewat IG jawabannya template ala2 bot semua
+V137,GJK-012194,solo,Jawa,5,netral,Kantor ku
+V138,GJK-013854,surabaya,Jawa,3,positif,Sangat bagus
+V139,GJK-000973,bandung,Jawa,5,positif,Bersih dan petugas nya ramah
+V140,GJK-001094,bandung,Jawa,5,netral,Salam satu aspal! NKRI
+V141,GJK-010957,semarang,Jawa,5,netral,Kantor gojek terletak di dekat fly over kalibanteng ini banyak sekali pengunjung untuk mendaftar menjadi anggota gojek
+V142,GJK-011776,solo,Jawa,5,netral,halo min mau tanya kalau benerin aplikasi gobis tidak bisa di download karena terpasang di hp sebelumnya. mau di download ulang. apakah bisa?🙏🏻 …
+V143,GJK-011836,solo,Jawa,5,netral,Mau tanya kalo misal buka suspend apakah akun bisa langsung akti....?
+V144,GJK-009632,jakarta_kemang,Jawa,4,netral,Ikut kasih bintang aja
+V145,GJK-003520,denpasar,Bali & Nusa Tenggara,1,negatif,jauh jauh tapi disuru balik abis antrean jam 9:10 pagi ..
+V146,GJK-012055,solo,Jawa,5,positif,Sementara ini baik2 aja lancar nyaman
+V147,GJK-015613,tangerang,Jawa,5,netral,Menyesap
+V148,GJK-009730,jakarta_kemang,Jawa,4,netral,Kantor pusat gojek
+V149,GJK-014966,tangerang,Jawa,3,netral,Biasa aja
+V150,GJK-009631,jakarta_kemang,Jawa,5,positif,Mantap jiwa
+V151,GJK-010028,jakarta_kemang,Jawa,5,netral,Okee
+V152,GJK-001993,banjarmasin,Kalimantan,5,positif,Mantap
+V153,GJK-000183,bandung,Jawa,1,negatif,"Driver ditambahin, kuota order tidak memadai.. tapi potongan ttp 20% tiap order. Bagaimana bisa suatu perusahaan tidak menyeimbangkan pendapatan dan kebutuhan? Kalo begini GOJEK hanya memperuntungkan sebelah pihak."
+V154,GJK-004626,depok,Jawa,3,negatif,Dari 3 tempat kantor yg saya datengin di depok doang yg jutek2 mukanya sama driver beda kyk di bogor maupun kemang
+V155,GJK-010915,semarang,Jawa,5,positif,"Antusiasme warga yang berminat mendaftar mitra sangat banyak, disarankan datang sebelum jam operasional buka"
+V156,GJK-006664,jakarta_blokm,Jawa,5,netral,Kereen kantornya
+V157,GJK-011634,semarang,Jawa,5,netral,terimakasih
+V158,GJK-014692,tangerang,Jawa,5,positif,Alhamdulillah Lancar Jaya Semoga Tidak Ada Kendala..
+V159,GJK-012556,surabaya,Jawa,5,netral,"Sore kak admin, kak mau tanya saya sdh dapat panggilan yg ke 3 kali tp saya gk bisa hadir, soalnya masih di luarkota, apakah bisa langsung kekantor untuk verifikasi. Terimakasih"
+V160,GJK-010611,medan,Sumatra,5,positif,Bagus
+V161,GJK-016143,yogyakarta,Jawa,5,netral,Biasa saja sih
+V162,GJK-007937,jakarta_kemang,Jawa,1,negatif,"Balikin sistem sperti dlu lg, mitra sejahtera ga kyak skarang mitra dijadiin sapi perahan..."
+V163,GJK-006001,jakarta_blokm,Jawa,1,negatif,"Pendaftaran mitra gofood susah banget, dibilangnya nomor sudah terpakai, padahal gagal daftar juga karena mereka."
+V164,GJK-007304,jakarta_kemang,Jawa,1,negatif,"Tempat bagus cuma pelayanannya minus alias kurang pinter untuk jadi mitra driver baru panggilan jauh2 dari luar Jabodetabek tidak ada surat domisili suruh pulang padahal di SMS tidak ada ket bawa domisili,sebelum2nya teman luar jabodetabek daftar tidak diminta domisili lah giliran hari ini tgl 6/11/2019 saya kecewa sekali dengan Gojek Kemang pelayanan tidak profesional karena saya disuruh pulang tidak ada domisili tapi ada mitra driver baru bisa lolos tanpa domisili per hari ini juga,,sangat mengecewakan"
+V165,GJK-014805,tangerang,Jawa,3,negatif,Tidak Ada Solusi ❌
+V166,GJK-000316,bandung,Jawa,5,positif,"service, ganti oli, ganti sparepart lengkap disini.. bisa dicicil pula.. tapi khusus driver gojek y"
+V167,GJK-012458,surabaya,Jawa,5,positif,Kantor Gojek Yang Berlokasi Di Ngagel Surabaya Dengan Layanan Yang Lumayan Baik. Untuk Parkir Gratis dan Sangat Teduh Serta Luas... Lokasi Berada Di tengah Kota Surabaya.
+V168,GJK-010628,palembang,Sumatra,1,negatif,"Tolong ya buat pendiri / semua yg pengurus gocar palembang 70% keseringan dapet mobil panas , bauk , jorok padahal ongkir gocar mahal di banding aplikasi lain Harusnya di kasih tau dong sama yg daftar gocar Mau di kasih bintang 1/2/3/4 ke gocar nya kesian takut gabisa narik lagi Makasih"
+V169,GJK-000114,bandung,Jawa,4,netral,Great place. Toiletnya kurang terjaga kebersihannya
+V170,GJK-004360,denpasar,Bali & Nusa Tenggara,5,negatif,"Kapan saya akan mendapatkan uang saya kembali, woiiiiii"
+V171,GJK-006021,jakarta_blokm,Jawa,5,netral,Bersih nyaman satpamnya ramah dan kasih informasi akurat harusnya di google map diedit sabtu minggu tutup😣 …
+V172,GJK-005920,jakarta_blokm,Jawa,1,negatif,"Untuk pihak gopay,mohon bantuan nya saya tidak pernah melakukan transaksi ilegal/tidak wajar,kenapa akun gopay saya diblokir/dibekukan mohon bantuan ya..."
+V173,GJK-008305,jakarta_kemang,Jawa,5,netral,Apakah untuk mutasi dari grab ke gojek masih bisa? Infonya dong
+V174,GJK-012376,solo,Jawa,5,netral,Mangtabs
+V175,GJK-009864,jakarta_kemang,Jawa,5,netral,Sayang bagus
+V176,GJK-008867,jakarta_kemang,Jawa,5,positif,Pelayanannya sangat ramah
+V177,GJK-006068,jakarta_blokm,Jawa,5,negatif,Serem ada truk
+V178,GJK-009250,jakarta_kemang,Jawa,4,netral,Pelayanany ok
+V179,GJK-001181,bandung,Jawa,5,netral,cuma lewat haha
+V180,GJK-008610,jakarta_kemang,Jawa,5,positif,"Bersih & nyaman, petugasnya ramah ramah"
+V181,GJK-006013,jakarta_blokm,Jawa,3,negatif,Akun aktif hampir 20 jam tapi cuma 2 orderan driver Lampung menangis
+V182,GJK-013371,surabaya,Jawa,1,negatif,Pelayanan nya sangat buruk sekali!!!!!
+V183,GJK-012411,solo,Jawa,2,netral,Menyesap
+V184,GJK-008170,jakarta_kemang,Jawa,4,netral,"Pelayanannya Bagus, Security nya kaku kya kanebo kering"
+V185,GJK-006192,jakarta_blokm,Jawa,5,positif,Bnyak sekali yg aq dpt keramahan sopan santun dll
+V186,GJK-002956,bogor,Jawa,5,positif,Keren nyaman
+V187,GJK-007711,jakarta_kemang,Jawa,5,negatif,"Yang mau komplen masalah aplikasi dan ambil masker, dateng kemari. Kalo mau gak antri datengnya pagi jam 6 aja."
+V188,GJK-015174,tangerang,Jawa,5,netral,Baru rencana kesono jg
+V189,GJK-006547,jakarta_blokm,Jawa,5,positif,Mantap lur🙏🏻😇😊 …
+V190,GJK-006783,jakarta_blokm,Jawa,5,positif,Mantap
+V191,GJK-016086,yogyakarta,Jawa,5,positif,Ok pelayanannya
+V192,GJK-011411,semarang,Jawa,5,netral,Oke pelayanaya
+V193,GJK-004289,denpasar,Bali & Nusa Tenggara,1,negatif,"Pelayanannya sangat buruk, sopir taksi menolak datang ke lokasi penjemputan dan menyuruh kami berjalan kaki sejauh 3 km untuk menemuinya. Dia juga tidak mau membatalkan perjalanan agar kami bisa memesan taksi lain, bahkan setelah berjalan beberapa kilometer pun dia tidak datang menjemput. Pengalaman terburuk yang pernah ada."
+V194,GJK-008254,jakarta_kemang,Jawa,5,netral,Kantor gojek kemang timur dlu saya daftar disini
+V195,GJK-006958,jakarta_blokm,Jawa,5,positif,Budaya mereka sangat menakjubkan.
+V196,GJK-006545,jakarta_blokm,Jawa,5,positif,Sangat membantu sekali gojek
+V197,GJK-001511,bandung,Jawa,5,netral,Sukses
+V198,GJK-014121,surabaya,Jawa,2,netral,Akunnya keren.... Kopdar tidak tahu bagaimana membahas pesanan tersebut.
+V199,GJK-007639,jakarta_kemang,Jawa,4,netral,"Tempat parkir nya lumayan luas dan tertata rapih, hanya saja lokasinya kurang terlihat krn tidak adanya keterangan Kantor Ops GoJek"
+V200,GJK-014644,tangerang,Jawa,5,netral,Mau tanya..kmren uda daftar online.disuruh datang ke kantor...hari sabtu buka gak ya..

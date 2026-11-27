@@ -1,0 +1,24 @@
+# Data privat
+/TA_DATA_PRIVAT/
+/_staging_privat/
+
+# Catatan dan eksperimen pribadi
+/sandbox/
+
+# Python virtual environment
+/venv/
+/.venv/
+
+# Arsip validasi
+/data/04_validasi_llm/arsip_*/
+executed_notebooks/
+cek_repo.ps1
+
+# IDE, cache, dan log lokal
+/.vscode/
+/logs/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+arsip_*/
+*.zip

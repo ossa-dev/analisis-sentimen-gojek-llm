@@ -1,0 +1,5 @@
+﻿ukuran,kappa,ci_bawah,ci_atas,kesesuaian_%,kategori
+Fleiss (3 pelabel),0.746,0.675,0.809,,substantial (substansial)
+Cohen A-B,0.727,0.638,0.811,81.875,substantial (substansial)
+Cohen A-C,0.756,0.665,0.839,83.75,substantial (substansial)
+Cohen B-C,0.755,0.663,0.839,83.75,substantial (substansial)

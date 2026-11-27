@@ -1,0 +1,11 @@
+Pelabel,Negatif,Netral,Positif,Skor_polaritas,Selisih_skor_polaritas,Selisih_netral_poin_pct,Penyimpangan_sebaran_poin_pct
+Label acuan,57,70,73,0.08,0.0,0.0,0.0
+Manusia A,56,75,69,0.065,-0.015,2.5,2.5
+Manusia B,51,68,81,0.15,0.06999999999999999,-1.0,4.0
+Manusia C,62,71,67,0.025,-0.055,0.5,3.0
+gpt-oss-20b run 1,60,76,64,0.02,-0.06,3.0,4.5
+gpt-oss-20b run 2,65,76,59,-0.03,-0.11,3.0,7.000000000000001
+Nemotron run 1,50,89,61,0.055,-0.025,9.5,9.5
+Nemotron run 2,55,92,53,-0.01,-0.09,11.0,11.0
+Qwen run 1,62,66,72,0.05,-0.03,-2.0,2.5
+Qwen run 2,65,66,69,0.02,-0.06,-2.0,4.0

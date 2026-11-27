@@ -1,0 +1,22 @@
+[
+  {
+    "berkas": "qwen_seluruh_hasil.csv",
+    "bytes": 1043079,
+    "sha256": "7ad7aff3934c7cf2e9303092bd5d7169ba90565b034275267fa93da7d2355c6a"
+  },
+  {
+    "berkas": "log_mentah_qwen_seluruh.jsonl",
+    "bytes": 1758733,
+    "sha256": "0bd7985c4bda3e1dc8cd64dd6b71fb06e2104a2418949aa265f53eda6a8b5980"
+  },
+  {
+    "berkas": "MANIFEST_QWEN_SELURUH.json",
+    "bytes": 1932,
+    "sha256": "d6b0980c1b5d0d94ecf3c2301f4ab2f27cffd98b8dd840ba5f381c47175d75bc"
+  },
+  {
+    "berkas": "label_qwen_seluruh_privat.csv",
+    "bytes": 2620604,
+    "sha256": "b74d0f27dbb1967a97fba8b62ea856e5a1c82764b45b570cc3d885bb7257298a"
+  }
+]

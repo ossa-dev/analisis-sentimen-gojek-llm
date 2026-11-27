@@ -1,0 +1,7 @@
+﻿model,run,kelas,precision,recall,f1,support
+qwen-3.8-27b,1,negatif,0.871,0.9474,0.9076,57
+qwen-3.8-27b,1,netral,0.8636,0.8143,0.8382,70
+qwen-3.8-27b,1,positif,0.9167,0.9041,0.9103,73
+qwen-3.8-27b,2,negatif,0.8154,0.9298,0.8689,57
+qwen-3.8-27b,2,netral,0.8636,0.8143,0.8382,70
+qwen-3.8-27b,2,positif,0.9565,0.9041,0.9296,73

@@ -1,0 +1,8 @@
+Kelompok,Cohen's kappa
+Antarmanusia (Manusia A vs Manusia B),0.728
+Antarmanusia (Manusia A vs Manusia C),0.759
+Antarmanusia (Manusia B vs Manusia C),0.729
+Rerata kappa antarmanusia,0.739
+Rerata kappa gpt-oss-20b (Run 1 & 2),0.73
+Rerata kappa Nemotron (Run 1 & 2),0.672
+Rerata kappa Qwen (Run 1 & 2),0.823

@@ -1,0 +1,4 @@
+﻿Model,Berlabel sama (%),Kappa antar-run,Kappa run 1,Kappa run 2,Rerata kappa dua run
+gpt-oss-20b,90.0,0.849,0.759,0.7,0.73
+Nemotron,87.5,0.806,0.713,0.631,0.672
+Qwen,95.0,0.925,0.827,0.82,0.823
